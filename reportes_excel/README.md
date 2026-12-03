@@ -141,7 +141,7 @@ python main.py --entrada mis_datos.xlsx --salida salida/mi_reporte.xlsx --grupo 
 
 ---
 
-## ⚙️ Parámetros
+## ⚙️ Parámetros.
 
 | Parámetro    | Obligatorio | Descripción                                                        | Valor por defecto       |
 | ------------- | :---------: | ------------------------------------------------------------------- | ----------------------- |
@@ -312,7 +312,7 @@ Las pruebas verifican las estadísticas descriptivas, la correlación, la detecc
 ## 👤 Autor
 
 **Kleber Bauza**
-Estudiante de Ingeniería de Sistemas e Ingeniería de Producción — Universidad Metropolitana.
+Estudiante de Ingeniería de Sistemas  — Universidad Metropolitana.
 
 ---
 
