@@ -95,8 +95,8 @@ Al no tener columnas fijas, funciona con **cualquier tabla** que tenga encabezad
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/kleber16/<tu-repositorio>.git
-cd <tu-repositorio>
+git clone https://github.com/kleber16/reportes-excel-automatizador.git
+cd reportes-excel-automatizador
 
 # 2. (Opcional pero recomendado) crear un entorno virtual
 python -m venv venv
